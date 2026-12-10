@@ -1,7 +1,6 @@
 ## Hi there 👋🏼
 
-I'm Julian, a Software Engineering student at Universidad Surcolombiana and a Systems Technician (SENA).
-I'm mostly interested in backend development and software architecture, and I'm currently learning machine learning.
+I'm Julian, a 9th-semester Software Engineering student at Universidad Surcolombiana, Systems Technician (SENA), and a member of the AWS Student Builder group. I build REST APIs and web applications using Java (Spring Boot), JavaScript/TypeScript (Node.js, React), and Python, with a strong interest in backend development, clean/hexagonal architecture, and software testing (JUnit, Mockito). I'm currently learning cloud services (Azure/AWS) and machine learning.
 
 ### Stack
 
